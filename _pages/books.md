@@ -31,37 +31,37 @@ nav_order: 8
 <div class="bookshelf-section">
 <div class="bookshelf-grid">
     <div class="bookshelf-book">
-      <div class="bookshelf-cover-wrap"><img class="bookshelf-cover" src="https://www.oreilly.com/covers/urn%3Aorm%3Abook%3A9781118746912/296w/?format=webp" alt="Cover of Algorithmic Trading: Winning Strategies and Their Rationale" loading="lazy"><span class="bookshelf-status">Finished</span></div>
+      <div class="bookshelf-cover-wrap"><img class="bookshelf-cover" src="https://books.google.com/books/content?id=CIwCTVqEj4oC&printsec=frontcover&img=1&zoom=1&source=gbs_api" alt="Cover of Algorithmic Trading: Winning Strategies and Their Rationale" loading="lazy"><span class="bookshelf-status">Finished</span></div>
       <p class="bookshelf-title">Algorithmic Trading: Winning Strategies and Their Rationale</p>
       <p class="bookshelf-author">Ernest P. Chan</p>
     </div>
     <div class="bookshelf-book">
-      <div class="bookshelf-cover-wrap"><img class="bookshelf-cover" src="https://covers.openlibrary.org/b/isbn/9781118778982-L.jpg" alt="Cover of Building Winning Algorithmic Trading Systems" loading="lazy"><span class="bookshelf-status">Finished</span></div>
+      <div class="bookshelf-cover-wrap"><img class="bookshelf-cover" src="https://books.google.com/books/content?id=2l7BAwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" alt="Cover of Building Winning Algorithmic Trading Systems" loading="lazy"><span class="bookshelf-status">Finished</span></div>
       <p class="bookshelf-title">Building Winning Algorithmic Trading Systems</p>
       <p class="bookshelf-author">Kevin J. Davey</p>
     </div>
     <div class="bookshelf-book">
-      <div class="bookshelf-cover-wrap"><img class="bookshelf-cover" src="https://covers.openlibrary.org/b/isbn/9781455586691-L.jpg" alt="Cover of Deep Work: Rules for Focused Success in a Distracted World" loading="lazy"><span class="bookshelf-status">Finished</span></div>
+      <div class="bookshelf-cover-wrap"><img class="bookshelf-cover" src="https://books.google.com/books/content?id=foeNrgEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" alt="Cover of Deep Work: Rules for Focused Success in a Distracted World" loading="lazy"><span class="bookshelf-status">Finished</span></div>
       <p class="bookshelf-title">Deep Work: Rules for Focused Success in a Distracted World</p>
       <p class="bookshelf-author">Cal Newport</p>
     </div>
     <div class="bookshelf-book">
-      <div class="bookshelf-cover-wrap"><img class="bookshelf-cover" src="https://covers.openlibrary.org/b/isbn/9780316849166-L.jpg" alt="Cover of The Crisis of Global Capitalism: Open Society Endangered" loading="lazy"><span class="bookshelf-status">Finished</span></div>
+      <div class="bookshelf-cover-wrap"><img class="bookshelf-cover" src="https://books.google.com/books/content?id=hDy-QgAACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" alt="Cover of The Crisis of Global Capitalism: Open Society Endangered" loading="lazy"><span class="bookshelf-status">Finished</span></div>
       <p class="bookshelf-title">The Crisis of Global Capitalism: Open Society Endangered</p>
       <p class="bookshelf-author">George Soros</p>
     </div>
     <div class="bookshelf-book">
-      <div class="bookshelf-cover-wrap"><img class="bookshelf-cover" src="https://covers.openlibrary.org/b/isbn/9780091947460-L.jpg" alt="Cover of How to Win Friends and Influence People" loading="lazy"><span class="bookshelf-status">Finished</span></div>
+      <div class="bookshelf-cover-wrap"><img class="bookshelf-cover" src="https://books.google.com/books/content?id=SNJYzcP-yQ4C&printsec=frontcover&img=1&zoom=1&source=gbs_api" alt="Cover of How to Win Friends and Influence People" loading="lazy"><span class="bookshelf-status">Finished</span></div>
       <p class="bookshelf-title">How to Win Friends and Influence People</p>
       <p class="bookshelf-author">Dale Carnegie</p>
     </div>
     <div class="bookshelf-book">
-      <div class="bookshelf-cover-wrap"><img class="bookshelf-cover" src="https://covers.openlibrary.org/b/isbn/9780735216372-L.jpg" alt="Cover of Thinking in Bets: Making Smarter Decisions When You Don't Have All the Facts" loading="lazy"><span class="bookshelf-status">Finished</span></div>
+      <div class="bookshelf-cover-wrap"><img class="bookshelf-cover" src="https://books.google.com/books/content?id=vLyOEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" alt="Cover of Thinking in Bets: Making Smarter Decisions When You Don't Have All the Facts" loading="lazy"><span class="bookshelf-status">Finished</span></div>
       <p class="bookshelf-title">Thinking in Bets: Making Smarter Decisions When You Don't Have All the Facts</p>
       <p class="bookshelf-author">Annie Duke</p>
     </div>
     <div class="bookshelf-book">
-      <div class="bookshelf-cover-wrap"><img class="bookshelf-cover" src="https://cdn.penguin.co.uk/dam-assets/books/9780241620229/9780241620229-jacket-large.jpg" alt="Cover of Dream Story" loading="lazy"><span class="bookshelf-status">Finished</span></div>
+      <div class="bookshelf-cover-wrap"><img class="bookshelf-cover" src="https://books.google.com/books/content?id=jiRYzwEACAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api" alt="Cover of Dream Story" loading="lazy"><span class="bookshelf-status">Finished</span></div>
       <p class="bookshelf-title">Dream Story</p>
       <p class="bookshelf-author">Arthur Schnitzler</p>
     </div>
