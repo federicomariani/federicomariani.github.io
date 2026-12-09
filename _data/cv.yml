@@ -78,7 +78,7 @@ cv:
           - Francesco Martella
         releaseDate: 2026-12
         url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7760640
-        summary: Working paper. Posted December 9, 2026.
+        summary: Working paper comparing machine learning and probabilistic modelling approaches for forecasting Dutch day-ahead electricity prices, with a focus on their predictive accuracy. Posted December 9, 2026.
 
       - title: "Deep Dive into Société Générale Trading Scandal: Systemic Risk, Control Failures, and the Limits of Modern Risk Management"
         authors:
@@ -87,7 +87,7 @@ cv:
           - Federico Mariani
         releaseDate: 2026-03
         url: https://www.researchgate.net/publication/401436116_Deep_Dive_into_Societe_Generale_Trading_Scandal_Systemic_Risk_Control_Failures_and_the_Limits_of_Modern_Risk_Management
-        summary: Preprint.
+        summary: Preprint examining the Société Générale trading scandal through the lenses of systemic risk, internal control failures, and the limitations of modern risk management.
 
       - title: "Supervised Machine Learning for Credit Default Prediction"
         authors:
