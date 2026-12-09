@@ -1,0 +1,20 @@
+<style>
+  body {
+    background-image: url('{{ "/assets/img/site-background.webp" | relative_url }}');
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+  }
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.88);
+    pointer-events: none;
+    z-index: -1;
+  }
+  [data-theme="dark"] body::before {
+    background: rgba(0, 0, 0, 0.82);
+  }
+</style>
