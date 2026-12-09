@@ -71,6 +71,15 @@ cv:
           - "Relevant coursework: Statistics for Machine Learning, Derivatives Valuation and Advanced Risk Management, Portfolio Analysis, Corporate Finance, Mergers and Acquisitions, Modern Banking Systems."
 
     Publications:
+      - title: "Forecasting Dutch Day-ahead Electricity Prices: Do Machine Learning and Probabilistic Models Improve Predictive Accuracy?"
+        authors:
+          - Mattia Croci
+          - Federico Mariani
+          - Francesco Martella
+        releaseDate: 2026-12
+        url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7760640
+        summary: Working paper. Posted December 9, 2026.
+
       - title: "Deep Dive into Société Générale Trading Scandal: Systemic Risk, Control Failures, and the Limits of Modern Risk Management"
         authors:
           - Massimo Capuano
