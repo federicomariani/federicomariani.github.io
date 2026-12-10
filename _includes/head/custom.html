@@ -26,8 +26,14 @@
 <script>
   document.addEventListener("DOMContentLoaded", function () {
     document.querySelectorAll(".publications .row").forEach(function (item) {
+      const links = item.querySelectorAll(".links a");
+      links.forEach(function (link) {
+        const label = link.textContent.trim().toLowerCase();
+        if (label === "doi") link.remove();
+        if (label === "website") link.textContent = "Paper link";
+      });
       const websiteLink = Array.from(item.querySelectorAll(".links a")).find(function (link) {
-        return link.textContent.trim().toLowerCase() === "website";
+        return link.textContent.trim().toLowerCase() === "paper link";
       });
       const preview = item.querySelector(".abbr img.preview");
       if (!websiteLink || !preview) return;
@@ -42,7 +48,6 @@
       imageLink.target = "_blank";
       imageLink.rel = "noopener noreferrer";
       imageLink.setAttribute("aria-label", "Open publication website");
-      websiteLink.hidden = true;
     });
   });
 </script>
