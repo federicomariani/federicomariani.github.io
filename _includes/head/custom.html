@@ -22,3 +22,28 @@
     display: none;
   }
 </style>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll(".publications .row").forEach(function (item) {
+      const websiteLink = Array.from(item.querySelectorAll(".links a")).find(function (link) {
+        return link.textContent.trim().toLowerCase() === "website";
+      });
+      const preview = item.querySelector(".abbr img.preview");
+      if (!websiteLink || !preview) return;
+
+      let imageLink = preview.closest("a");
+      if (!imageLink) {
+        imageLink = document.createElement("a");
+        preview.parentNode.insertBefore(imageLink, preview);
+        imageLink.appendChild(preview);
+      }
+      imageLink.href = websiteLink.href;
+      imageLink.target = "_blank";
+      imageLink.rel = "noopener noreferrer";
+      imageLink.setAttribute("aria-label", "Open publication website");
+      websiteLink.hidden = true;
+    });
+  });
+</script>
+
